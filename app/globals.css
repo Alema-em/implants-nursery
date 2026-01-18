@@ -4,6 +4,9 @@
   --background: #ffffff;
   --foreground: #171717;
 }
+html, body {
+  overflow-x: hidden;
+}
 
 @theme inline {
   --color-background: var(--background);
@@ -11,6 +14,14 @@
   --font-sans: var(--font-geist-sans);
   --font-mono: var(--font-geist-mono);
 }
+html, body {
+  cursor: url("/assets/cursor/leaf.png") 16 16, auto;
+}
+
+button, a {
+  cursor: pointer;
+}
+
 
 @media (prefers-color-scheme: dark) {
   :root {
@@ -18,6 +29,32 @@
     --foreground: #ededed;
   }
 }
+
+@keyframes scrollY {
+  from {
+    transform: translateY(0);
+  }
+  to {
+    transform: translateY(-66%);
+  }
+}
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}
+
+.scrollbar-hide {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
 
 body {
   background: var(--background);
