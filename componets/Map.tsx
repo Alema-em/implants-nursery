@@ -17,7 +17,7 @@ export default function Map() {
         </h2>
 
         <p className="text-lg text-gray-600 max-w-2xl">
-          Come experience our plants in person — carefully grown, thoughtfully placed,
+          Come experience our plants in person carefully grown, thoughtfully placed
           and ready to transform your space.
         </p>
       </div>

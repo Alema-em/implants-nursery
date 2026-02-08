@@ -16,7 +16,7 @@ export default function Footer() {
         <div>
           <h3 className="text-xl font-semibold mb-4">Implants Nursery</h3>
           <p className="text-white/70 leading-relaxed max-w-sm">
-            We design living spaces that feel calm, intentional, and alive 
+            We design living spaces that feel calm, intentional and alive 
             through thoughtful plant selection, balance and long-term care.
           </p>
         </div>
@@ -91,7 +91,7 @@ export default function Footer() {
       {/* BOTTOM BAR */}
       <div className="border-t border-white/10 py-6 text-sm text-white/50 flex justify-between px-6 max-w-6xl mx-auto">
         <span>© 2026 Implants. All rights reserved.</span>
-        <span>Designed with care </span>
+        <span>Designed by Alema Emran </span>
       </div>
     </footer>
   );

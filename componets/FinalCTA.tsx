@@ -32,7 +32,7 @@ export default function FinalCTA() {
         {/* Subtext */}
         <p className="mx-auto mt-6 max-w-2xl text-lg text-white/70">
           Whether it’s a quiet corner, a home full of light, or a garden waiting
-          to breathe — we’ll help you design a space that feels alive, calm, and
+          to breathe we’ll help you design a space that feels alive, calm and
           intentional.
         </p>
 

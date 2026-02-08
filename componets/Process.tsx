@@ -17,7 +17,7 @@ export default function Process() {
         </h2>
 
         <p className="max-w-2xl text-xl md:text-2xl text-gray-700 leading-relaxed">
-          A thoughtful process shaped by experience, patience, and care.
+          A thoughtful process shaped by experience, patience and care.
         </p>
       </div>
 
@@ -33,7 +33,7 @@ export default function Process() {
             Understand Your Space
           </h3>
           <p className="text-gray-700 text-lg leading-relaxed">
-            We listen first — sunlight, space, lifestyle, and long-term goals.
+            We listen first sunlight, space, lifestyle and long-term goals.
           </p>
         </div>
 
@@ -44,7 +44,7 @@ export default function Process() {
             Select the Right Plants
           </h3>
           <p className="text-gray-700 text-lg leading-relaxed">
-            Carefully choose plants that thrive — not just survive.
+            Carefully choose plants that thrive not just survive.
           </p>
         </div>
 
@@ -55,7 +55,7 @@ export default function Process() {
             Design & Placement
           </h3>
           <p className="text-gray-700 text-lg leading-relaxed">
-            Balance layouts that feel natural, timeless, and calming.
+            Balance layouts that feel natural, timeless and calming.
           </p>
         </div>
 

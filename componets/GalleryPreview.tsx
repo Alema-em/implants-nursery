@@ -43,8 +43,8 @@ export default function GalleryPreview() {
     </h2>
 
     <p className="max-w-2xl mx-auto text-xl md:text-2xl text-gray-700 leading-relaxed opacity-80 mt-1 text-sm md:text-base">
-      Thoughtfully designed plant spaces — tailored for homes, gardens,
-      workspaces, and everything in between.
+      Thoughtfully designed plant spaces tailored for homes, gardens,
+      workspaces and everything in between.
     </p>
   </div>
 </div>

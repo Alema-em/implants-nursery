@@ -4,6 +4,8 @@ import { motion, useScroll, useTransform } from "framer-motion";
 import { useState } from "react";
 
 export default function Hero() {
+    
+
   const { scrollY } = useScroll();
   const [menuOpen, setMenuOpen] = useState(false);
 
